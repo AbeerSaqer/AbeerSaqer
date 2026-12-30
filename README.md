@@ -11,6 +11,7 @@ I'm always learning and building to reach my goals.
 
 | Project | About |
 |---|---|
+| [SMS Spam Classifier](https://github.com/AbeerSaqer/spam-classifier) | Machine learning model that detects spam SMS messages (Python, scikit-learn) |
 | [Azkar App](https://github.com/AbeerSaqer/Azkar_App) | An app for daily Azkar |
 | [Notes App](https://github.com/AbeerSaqer/Notes_app) | Writing and keeping notes |
 | [QR Code Generator](https://github.com/AbeerSaqer/Qr_code_generator) | Generating QR codes |
