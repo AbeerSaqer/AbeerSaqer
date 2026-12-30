@@ -1,5 +1,5 @@
 
-## Hi there, I'm Abeer 👋✨
+<!-- ## Hi there, I'm Abeer 👋✨
 I am a computer systems engineer, with knowledge in many areas of information technology.
 I always strive to develop myself to reach my goals.
 
@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 ![image](https://user-images.githubusercontent.com/87999447/181461538-97546f05-938d-461c-b858-7bfff78e403f.png)
 -->
 
-
+<!--
 Programming Languages & Frameworks
 
 <p align="left">
@@ -64,6 +64,71 @@ Operating Systems
 </p>
 <br>
 Professional Certificate Badges
+
+<p align="left">
+  <a href="https://www.credly.com/badges/ae260f23-5106-405e-b98f-f160fe48e378" target="_blank">
+    <img src="https://images.credly.com/images/a34119f2-402f-4443-8555-ccfe2520f1df/linkedin_thumb_GCC_badge_PGM_1000x1000.png" height="120" alt="Google Project Management Professional Certificate"/>
+  </a>
+</p>
+<br> 
+-->
+
+## Hi there, I'm Abeer 👋✨
+I'm a **Computer Systems Engineer** with a background across many areas of IT.
+I'm always learning and building to reach my goals.
+
+🌱 **Currently learning:** Artificial Intelligence (AI)
+
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=21&color=999FF7&background=C3C3C318&width=300&height=40&lines=Computer+Engineering;Problem+Solving;Digital+Marketing;Time+Management;project+management)](https://git.io/typing-svg)
+
+### 🚀 Featured Projects
+
+| Project | About |
+|---|---|
+| [Azkar App](https://github.com/AbeerSaqer/Azkar_App) | An app for daily Azkar |
+| [Notes App](https://github.com/AbeerSaqer/Notes_app) | Writing and keeping notes |
+| [QR Code Generator](https://github.com/AbeerSaqer/Qr_code_generator) | Generating QR codes |
+| [Google Maps with Flutter](https://github.com/AbeerSaqer/Use_GoogleMaps_with_Flutter) | Using Google Maps in a Flutter app |
+
+### 📫 Contact
+[![Email](https://img.shields.io/badge/Email-abeersaqer2000%40gmail.com-999FF7?style=flat&logo=gmail&logoColor=white)](mailto:abeersaqer2000@gmail.com)
+
+### 🛠️ Skills
+
+**Programming Languages & Frameworks**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++"/>
+  <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java"/>
+  <img src="https://skillicons.dev/icons?i=python" height="40" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="SQL"/>
+  <img src="https://skillicons.dev/icons?i=flutter" height="40" alt="Flutter"/>
+  <img src="https://skillicons.dev/icons?i=dart" height="40" alt="Dart"/>
+</p>
+<br>
+**Technologies**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git"/>
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/>
+</p>
+<br>
+**Tools & Software**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code"/>
+  <img src="https://skillicons.dev/icons?i=androidstudio" height="40" alt="Android Studio"/>
+</p>
+<br>
+**Operating Systems**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=windows" height="40" alt="Windows"/>
+  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux"/>
+</p>
+<br>
+### 🏅 Certificates
 
 <p align="left">
   <a href="https://www.credly.com/badges/ae260f23-5106-405e-b98f-f160fe48e378" target="_blank">
