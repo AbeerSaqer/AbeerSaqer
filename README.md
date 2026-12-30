@@ -107,6 +107,7 @@ I'm always learning and building to reach my goals.
   <img src="https://skillicons.dev/icons?i=dart" height="40" alt="Dart"/>
 </p>
 <br>
+
 **Technologies**
 
 <p align="left">
@@ -114,6 +115,7 @@ I'm always learning and building to reach my goals.
   <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub"/>
 </p>
 <br>
+
 **Tools & Software**
 
 <p align="left">
@@ -128,11 +130,18 @@ I'm always learning and building to reach my goals.
   <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux"/>
 </p>
 <br>
+
 ### 🏅 Certificates
 
 <p align="left">
   <a href="https://www.credly.com/badges/ae260f23-5106-405e-b98f-f160fe48e378" target="_blank">
     <img src="https://images.credly.com/images/a34119f2-402f-4443-8555-ccfe2520f1df/linkedin_thumb_GCC_badge_PGM_1000x1000.png" height="120" alt="Google Project Management Professional Certificate"/>
+  </a>
+   <a href="https://academy.claude.com/verify/bd10e668aa249bc3eb7ceae1e7e60312" target="_blank">
+    <img src="https://academy.claude.com/og/badges/claude-101.png" height="120" alt="Claude 101 - Claude Academy"/>
+  </a>
+  <a href="https://academy.claude.com/verify/b54f6cd9a617f9c30592a790eb9ce406" target="_blank">
+    <img src="https://academy.claude.com/og/badges/introduction-to-claude-cowork.png" height="120" alt="Introduction to Claude Cowork - Claude Academy"/>
   </a>
 </p>
 <br>
