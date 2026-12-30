@@ -1,5 +1,3 @@
-
-
 ## Hi there, I'm Abeer 👋✨
 I'm a **Computer Systems Engineer** with a background across many areas of IT.
 I'm always learning and building to reach my goals.
@@ -19,7 +17,8 @@ I'm always learning and building to reach my goals.
 | [Google Maps with Flutter](https://github.com/AbeerSaqer/Use_GoogleMaps_with_Flutter) | Using Google Maps in a Flutter app |
 
 ### 📫 Contact
-[![Email](https://img.shields.io/badge/Email-abeersaqer23%40gmail.com-999FF7?style=flat&logo=gmail&logoColor=white)](mailto:abeersaqer23@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abeer%20Saqer-0A66C2?style=flat)](https://www.linkedin.com/in/abeer-saqer/)
+[![Email](https://img.shields.io/badge/Email-abeersaqer2000%40gmail.com-999FF7?style=flat&logo=gmail&logoColor=white)](mailto:abeersaqer2000@gmail.com)
 
 ### 🛠️ Skills
 
@@ -50,6 +49,7 @@ I'm always learning and building to reach my goals.
   <img src="https://skillicons.dev/icons?i=androidstudio" height="40" alt="Android Studio"/>
 </p>
 <br>
+
 **Operating Systems**
 
 <p align="left">
@@ -64,11 +64,14 @@ I'm always learning and building to reach my goals.
   <a href="https://www.credly.com/badges/ae260f23-5106-405e-b98f-f160fe48e378" target="_blank">
     <img src="https://images.credly.com/images/a34119f2-402f-4443-8555-ccfe2520f1df/linkedin_thumb_GCC_badge_PGM_1000x1000.png" height="120" alt="Google Project Management Professional Certificate"/>
   </a>
-   <a href="https://academy.claude.com/verify/bd10e668aa249bc3eb7ceae1e7e60312" target="_blank">
+  <a href="https://academy.claude.com/verify/bd10e668aa249bc3eb7ceae1e7e60312" target="_blank">
     <img src="https://academy.claude.com/og/badges/claude-101.png" height="120" alt="Claude 101 - Claude Academy"/>
   </a>
   <a href="https://academy.claude.com/verify/b54f6cd9a617f9c30592a790eb9ce406" target="_blank">
     <img src="https://academy.claude.com/og/badges/introduction-to-claude-cowork.png" height="120" alt="Introduction to Claude Cowork - Claude Academy"/>
+  </a>
+  <a href="https://www.credly.com/badges/77518d7e-1605-4d44-a34f-0c52d7daaa77" target="_blank">
+    <img src="https://images.credly.com/images/f5c094f4-e07c-44e0-b685-4ffd8980fd53/linkedin_thumb_blob" height="120" alt="Generative AI Overview for Project Managers - PMI"/>
   </a>
 </p>
 <br>
